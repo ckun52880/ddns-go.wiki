@@ -1,16 +1,16 @@
 ### 阿里云错误代码 InvalidTimeStamp.Expired
 > 你电脑时间和阿里云服务器相差超过 15 分钟，请调整你电脑时间
 
-# 忘记用户名或密码
+### 忘记用户名或密码
 > 用户名和密码位于 配置文件 中（默认位于当前用户目录下的 .ddns_go_config.yaml 文件中)
 
-开启 禁止公网访问 后无法通过域名访问
-只有遵守 [RFC 1918](https://www.rfc-editor.org/rfc/rfc1918) 的网络被允许，范围段为：
+### 开启 禁止公网访问 后无法通过域名访问
+> 只有遵守 [RFC 1918](https://www.rfc-editor.org/rfc/rfc1918) 的网络被允许，范围段为：
 
-10.0.0.0    - 10.255.255.255
-172.16.0.0  - 172.31.255.255
-192.168.0.0 - 192.168.255.255
-x509: certificate signed by unknown authority
+`10.0.0.0    - 10.255.255.255`
+`172.16.0.0  - 172.31.255.255`
+`192.168.0.0 - 192.168.255.255`
+### x509: certificate signed by unknown authority
 安装可信证书或在启动时添加选项 -skipVerify 跳过证书验证
 
 CPU是 ARMv7 Processor rev 0 (v7l)，无法使用 armv7 架构的 ddns-go
